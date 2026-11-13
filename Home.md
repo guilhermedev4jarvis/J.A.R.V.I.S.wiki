@@ -1,4 +1,4 @@
-# 🤖 J.A.R.V.I.S. Project — Home Wiki (MARK LVI)
+# 🤖 J.A.R.V.I.S. Project — Home Wiki (MARK LXI)
 
 Bem-vindo à central de documentação do **Projeto J.A.R.V.I.S. (Just A Rather Very Intelligent System)**. Este espaço reúne as especificações técnicas, guias de engenharia e referências de módulos do assistente virtual autônomo baseado no ecossistema **MARK LVI (56)**.
 
