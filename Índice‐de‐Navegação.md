@@ -1,17 +1,13 @@
-# 🧭 Índice de Navegação
+# 🗺️ Índice de Navegação Completo — J.A.R.V.I.S. (MARK LXI)
 
-Esta página serve como o mapa estrutural completo do repositório `guilhermesdevschool/J.A.R.V.I.S`. Use os links abaixo para acessar diretamente a documentação de cada camada do ecossistema.
+1. 🏠 **[Home](Home)** — Visão geral e links principais.
+2. 🚀 **[Guia de Navegação](Guia-de-Navegação)** — Requisitos, instalação modular e execução.
+3. ⚙️ **[Módulo de Ação](Módulo-de-Ação)** — Catálogo de tools e domínios funcionais.
+4. 🧩 **[Ecossistema de Plugins Customizados](Ecossistema-de-Plugins-Customizados)** — Criação de actions e contratos.
+5. 📊 **[Painel-de-Controle-Visual](Painel-de-Controle-Visual)** — Dashboard web e rotas REST.
+6. 🔒 **[Governança e Privacidade](Governança-e-Privacidade)** — Biometria, segurança local e licença.
+7. 🧠 **[J.A.R.V.I.S](J.A.R.V.I.S)** — Estrutura de arquivos e motores híbridos.
+8. 🗺️ **[Índice de Navegação](Índice-de-Navegação)** — Índice de referência.
 
-## 📁 1. Infraestrutura do Sistema
-*   [Guia de Instalação e Início Rápido](Guia-de-Instalação): Requisitos de hardware, instalação de dependências e variáveis `.env`.
-*   [Governança e Privacidade](Governança-e-Privacidade): Filosofia *local-first*, isolamento de dados e chaves criptográficas.
-
-## 📁 2. Motores e Execução Autônoma
-*   [Matriz de Módulos de Ação (Actions)](Módulos-de-Ação): Lista detalhada das ferramentas nativas do sistema de arquivos à CLI.
-*   [Ecossistema de Plugins Customizados](Ecossistema-de-Plugins-Customizados): Framework de extensão de habilidades baseada em moldes dinâmicos.
-
-## 📁 3. Interface e Controle
-*   [Painel de Controle Visual (Dashboard)](Painel-de-Controle-Visual): Gerenciamento do servidor Flask local, interface web e segurança de acesso.
-
----
-[⬅️ Voltar para a Página Inicial](Home)
+* **GitHub:** [://github.com](https://://github.com)
+* **Landing Page:** [guilhermesdevschool.github.io/J.A.R.V.I.S/](https://github.io)
