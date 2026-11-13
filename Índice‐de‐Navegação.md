@@ -10,4 +10,4 @@
 8. 🗺️ **[Índice de Navegação](Índice-de-Navegação)** — Índice de referência.
 
 * **GitHub:** [://github.com](https://://github.com)
-* **Landing Page:** [guilhermesdevschool.github.io/J.A.R.V.I.S/](https://github.io)
+* **Landing Page:** [guilhermedev4jarvis.github.io/J.A.R.V.I.S/](https://github.io)
