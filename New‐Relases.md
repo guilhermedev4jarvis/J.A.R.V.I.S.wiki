@@ -5,7 +5,7 @@ Bem-vindo ao registro oficial de lançamentos e atualizações arquiteturais do 
 ---
 
 ## 📦 Release Atual: `MARK LXI (61)` — *Agent OS Edition*
-**Status:** `SYSTEMS NOMINAL` · **Pacote Verificado:** `JARVIS_MARK_LXI_verified.zip` · **Ano:** 2026
+**Status:** `SYSTEMS NOMINAL` · **Pacote Verificado:** `jarvis_project.zip` · **Ano:** 2026
 
 A geração **MARK LXI (61)** transforma o assistente em um ecossistema autônomo *offline-first* e multiplataforma (**Windows, macOS e Linux**), eliminando a dependência obrigatória de nuvem e introduzindo camadas avançadas de biometria e integração com engines de desenvolvimento.
 
