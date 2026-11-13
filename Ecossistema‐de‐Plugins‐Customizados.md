@@ -1,18 +1,8 @@
-# 🔌 Ecossistema de Plugins Customizados
+# 🧩 Ecossistema de Plugins Customizados — MARK LXI (61)
 
-O diretório `jarvis_project/plugins/` permite que o sistema J.A.R.V.I.S. seja expandido indefinidamente com habilidades específicas que não alteram o motor principal do agente (`core`).
+O sistema permite expansão modular através do contrato `TOOL` em arquivos Python dentro de `actions/`. Cada tool deve retornar um objeto `core.outcome` (`done`, `failed`, `ask`, `started` ou `unverified`). 
 
-## 🛠️ Como Criar um Novo Plugin
-O projeto fornece uma estrutura padrão em `plugins/_template.py`. Para registrar uma nova habilidade:
-
-1.  Crie um novo arquivo `.py` dentro de `jarvis_project/plugins/`.
-2.  Defina a classe principal e os métodos de execução.
-3.  Descreva os metadados e parâmetros esperados em formato JSON no cabeçalho do código (isso permite que a LLM compreenda o que o plugin faz).
-
-## 📦 Plugins Inclusos de Fábrica
-*   **`whatsapp_web.py`**: Automação de mensagens e leitura de notificações via navegador.
-*   **`cotacao_dolar.py` / `clima.py`**: Consultas em tempo real de APIs financeiras e meteorológicas.
-*   **`treinador_base/`**: Módulo integrado para metodologias de futebol e fichas de treinamento (Sub-13).
+Para visualizar a estrutura base de código e os exemplos de implementação da função manipuladora (`handler`), consulte a documentação completa no repositório do projeto.
 
 ---
-[⬅️ Voltar para a Página Inicial](Home)
+⬅️ **[Anterior: Módulo de Ação](Módulo-de-Ação)** | ➡️ **[Próxima: Painel de Controle Visual](Painel-de-Controle-Visual)**
