@@ -1,18 +1,12 @@
-# ⚙️ Matriz de Módulos de Ação (Actions)
+# ⚙️ Matriz de Módulos de Ação (Actions) — MARK LXI (61)
 
-Os módulos em `jarvis_project/actions/` representam as ferramentas diretas que a IA pode descobrir e executar para interagir com o seu computador de forma autônoma.
+As capacidades do **J.A.R.V.I.S. — MARK LXI** estão organizadas em cinco domínios no diretório `actions/`:
 
-## 🗂️ Módulos de Desenvolvimento e Código
-*   **`code_assist.py` / `code_forge.py`**: Automatizam a criação de estruturas de pastas, codificação de blocos de lógica e correção de erros.
-*   **`code_review_local.py`**: Analisa a sintaxe e a segurança do código local sem enviar arquivos para a nuvem.
-
-## 💻 Módulos de Controle do Computador
-*   **`powershell_assist.py` / `powershell_cmd.py`**: Permitem à IA interagir com o terminal do Windows para gerenciar o sistema operacional.
-*   **`computer_control.py` / `window_manager.py`**: Controlam janelas do sistema operacional, cliques e posicionamento em tela.
-*   **`screenshot_ocr.py` / `screen_processor.py`**: Capturam a tela e usam OCR para ler o que o usuário está vendo.
-
-## 🔎 Pesquisa e Análise Avançada
-*   **`deep_research.py`**: Realiza pesquisas web profundas e recursivas, gerando relatórios formatados em Markdown com referências e citações das fontes.
+* **Produtividade e Conhecimento:** `mission_planner`, `routine_orchestrator`, `local_doc_rag`, `meeting_transcriber`.
+* **Visão Computacional e Tela:** `screenshot_ocr`, `screen_context_advisor`, `screen_memory_timeline`.
+* **Autonomia e Integrações:** `context_triggers`, `webhook_bridge` (Discord, ntfy, Home Assistant), `intruder_alert`.
+* **Sistema Operacional e Áudio:** `desktop_control`, `window_workspace_saver`, `app_audio_mixer`, `power_profile_manager`, `whatsapp_web`.
+* **Desenvolvimento e Segurança:** `git_voice_copilot`, `code_studio` (Roblox, Blender, Godot), `powershell_tool`, `secure_vault_helper`.
 
 ---
-[⬅️ Voltar para a Página Inicial](Home)
+⬅️ **[Anterior: Guia de Navegação](Guia-de-Navegação)** | ➡️ **[Próxima: Ecossistema de Plugins Customizados](Ecossistema-de-Plugins-Customizados)**
