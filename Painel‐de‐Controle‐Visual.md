@@ -1,18 +1,10 @@
-# 📊 Painel de Controle Visual (Dashboard)
+# 📊 Painel de Controle Visual (Dashboard) — MARK LXI (61)
 
-O J.A.R.V.I.S. inclui uma interface de usuário visual e segura executada através de um servidor web local baseado em Flask no diretório `jarvis_project/dashboard/`.
+O módulo `dashboard/server.py` fornece uma interface web local (`dashboard/static/app.html`) para monitoramento e controle via navegador:
 
-## 🌐 Componentes da Interface
-*   **`server.py`**: Inicializa o microsserviço local e gerencia as rotas web seguras.
-*   **`static/app.html`**: Painel interativo com gráficos de consumo de hardware, logs em tempo real e controle de estado do agente.
-*   **`static/login.html`**: Camada de proteção de segurança com criptografia integrada via `crypto-js.min.js`.
-
-## ⚙️ Como Inicializar o Dashboard
-Por padrão, o servidor web é disparado junto ao `main.py`. Caso queira executá-lo em modo de desenvolvimento isolado, rode:
-```bash
-python jarvis_project/dashboard/server.py
-```
-A interface estará acessível via navegador através do endereço local `http://localhost:5000` (ou a porta mapeada nas suas configurações).
+* **Recursos:** Gerenciamento de missões, rotinas, timeline de tela e mixer de áudio/guardião.
+* **Endpoints REST (`/api/...`):** Disponibiliza rotas autenticadas como `/api/missions`, `/api/triggers`, `/api/timeline`, `/api/audio` e `/api/guardian`.
+* **Loop Proativo:** Executado via `actions/proactive.py` para avaliação de gatilhos e webhooks.
 
 ---
-[⬅️ Voltar para a Página Inicial](Home)
+⬅️ **[Anterior: Ecossistema de Plugins](Ecossistema-de-Plugins-Customizados)** | ➡️ **[Próxima: Governança e Privacidade](Governança-e-Privacidade)**
